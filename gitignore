@@ -1,0 +1,4 @@
+*.raw
+*.db
+*.net
+__pycache__/
