@@ -14,7 +14,7 @@ LTspice + Python study of how the choice of voltage regulator and the wake-up in
 
 ## Simulated battery current
 
-![Waveforms](waveforms.png)
+![Waveforms](waveforms.png.png)
 
 ## Assumptions
 
@@ -30,7 +30,7 @@ The regulator models are behavioral placeholders. Replace them with real parts o
 
 ## Results
 
-![Battery life](battery_life_ltspice.png)
+![Battery life](battery_life_ltspice.png.png)
 
 | Wake-up interval | LDO | Buck |
 | :--- | ---: | ---: |
