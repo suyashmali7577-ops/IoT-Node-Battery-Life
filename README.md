@@ -10,7 +10,7 @@ LTspice + Python study of how the choice of voltage regulator and the wake-up in
 
 ## LTspice model
 
-![Schematic](schematic.png)
+![Schematic](schematic.png.png)
 
 ## Simulated battery current
 
