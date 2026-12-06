@@ -14,7 +14,7 @@ LTspice + Python study of how the choice of voltage regulator and the wake-up in
 
 ## Simulated battery current
 
-![Waveforms](waveforms.png.png)
+![Waveforms](waveform.png.png)
 
 ## Assumptions
 
